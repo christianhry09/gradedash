@@ -1,0 +1,7 @@
+{
+  "name": "gradedash",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Free semester grade and deadline dashboard for college students",
+  "engines": { "node": ">=18" }
+}
